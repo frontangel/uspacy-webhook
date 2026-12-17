@@ -1,4 +1,12 @@
-# Application boilerplate for Uspacy marketplace
+# Uspacy Webhook
+
+Sends leads from any source that supports webhooks into Uspacy CRM, without writing code.
+
+An app for the Uspacy marketplace, built with React, TypeScript, Redux Toolkit and MUI.
+
+## Development
+
+Based on the Uspacy marketplace boilerplate.
 
 ## Available Scripts
 
